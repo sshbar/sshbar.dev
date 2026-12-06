@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code signing policy and privacy | SSHbar</title>
+  <meta name="description" content="How SSHbar's Windows releases are signed, who can approve signing, and what the app sends over the network.">
+  <link rel="canonical" href="https://sshbar.dev/code-signing-policy">
+  <link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="/">
+      <img src="/media/icon.svg" alt="" width="36" height="36">
+      <span>SSHbar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#download">Download</a>
+      <a href="https://github.com/sshbar/SSHBar">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="policy wrap">
+    <h1>Code signing policy</h1>
+    <p class="lede">
+      Free code signing provided by <a href="https://about.signpath.io">SignPath.io</a>,
+      certificate by <a href="https://signpath.org">SignPath Foundation</a>.
+    </p>
+
+    <h2>What gets signed</h2>
+    <p>
+      The Windows installer and the portable <code>.exe</code> of each SSHbar release. They're built
+      from the source code in <a href="https://github.com/sshbar/SSHBar">github.com/sshbar/SSHBar</a>
+      by GitHub Actions (<a href="https://github.com/sshbar/SSHBar/blob/master/.github/workflows/release.yml">release.yml</a>),
+      never on a personal computer, and every release is approved by hand before it's signed.
+    </p>
+
+    <h2>Team roles</h2>
+    <dl class="roles">
+      <dt>Committers and reviewers</dt>
+      <dd><a href="https://github.com/NicolaeO">Nicolae Orlov</a>. Changes from anyone else, such as pull requests, are reviewed by a committer before they're merged.</dd>
+      <dt>Approvers</dt>
+      <dd>The owners of the <a href="https://github.com/orgs/sshbar/people?query=role%3Aowner">sshbar GitHub organization</a>, currently Nicolae Orlov.</dd>
+    </dl>
+    <p>Everyone in these roles uses multi-factor authentication for GitHub and SignPath.</p>
+
+    <h2 id="privacy">Privacy policy</h2>
+    <p>
+      SSHbar has no accounts, no analytics and no telemetry. It connects only to the places below.
+    </p>
+    <ul class="policy-list">
+      <li>
+        <strong>Your servers.</strong> SSH and SFTP connections go only to the hosts you add, through the
+        jump hosts you choose.
+      </li>
+      <li>
+        <strong>GitHub, to check for updates.</strong> At startup the app asks GitHub's public API for the
+        latest SSHbar release. The request carries nothing about you, your hosts or your files, but like any
+        web request it shows GitHub your IP address (see
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).
+        SSHbar never downloads or installs anything by itself. Turn the check off in <i>Settings → About</i>.
+      </li>
+      <li>
+        <strong>Proton Pass, if you turn it on.</strong> SSHbar runs Proton's own <code>pass-cli</code> on your
+        computer to read the items you pick. That tool talks to Proton under
+        <a href="https://proton.me/legal/privacy">Proton's privacy policy</a>.
+      </li>
+      <li>
+        <strong>Your sync file, if you create one.</strong> It's written only to the folder you choose, encrypted
+        with your master password. Whatever syncs that folder (Dropbox, Syncthing, a NAS) works under its own terms.
+      </li>
+    </ul>
+    <p>
+      This website is served by Cloudflare, and the download section asks GitHub's API for the latest release
+      from your browser. It sets no cookies and uses no analytics.
+    </p>
+
+    <h2>Questions and reports</h2>
+    <p>
+      Report a security problem as described in the
+      <a href="https://github.com/sshbar/SSHBar/blob/master/SECURITY.md">security policy</a>, and anything
+      else in <a href="https://github.com/sshbar/SSHBar/issues">GitHub issues</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>SSHbar is open source under the MIT license, made by <a href="https://nicuorlov.com">Nicolae Orlov</a>.</p>
+    <ul>
+      <li><a href="https://github.com/sshbar/SSHBar">Source code</a></li>
+      <li><a href="/code-signing-policy">Code signing policy</a></li>
+      <li><a href="https://github.com/sshbar/SSHBar/blob/master/SECURITY.md">Security policy</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

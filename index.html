@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SSHbar: a free SSH client for Windows, Linux and Android</title>
+  <meta name="description" content="Free, open-source SSH client with a terminal, SFTP file manager, port forwarding, jump hosts and live server stats. Sync your hosts between devices with an encrypted file, no account needed. Works with Proton Pass.">
+  <link rel="canonical" href="https://sshbar.dev/">
+  <link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/media/icon-256.png">
+  <meta name="theme-color" content="#eef2f0">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sshbar.dev/">
+  <meta property="og:title" content="SSHbar: where all your servers meet">
+  <meta property="og:description" content="Free, open-source SSH client for Windows, Linux and Android. Terminal, files, port forwarding and live server stats, with your hosts synced between devices and no account.">
+  <meta property="og:image" content="https://sshbar.dev/media/hero.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="/">
+      <img src="/media/icon.svg" alt="" width="36" height="36">
+      <span>SSHbar</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#menu">Features</a>
+      <a href="#download">Download</a>
+      <a href="https://github.com/sshbar/SSHBar">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Where all your servers meet<span class="cursor" aria-hidden="true"></span></h1>
+      <p class="lede">
+        SSHbar is a free, open-source SSH client for Windows, Linux and Android. Terminal, files,
+        port forwarding and live server stats in one window, and your hosts on every device
+        without an account.
+      </p>
+      <div class="cta">
+        <a class="btn" id="hero-download" href="#download">Download SSHbar</a>
+        <p class="cta-meta" id="hero-meta">Free and open source under the MIT license.</p>
+      </div>
+      <p class="name-note">The name is SSH plus <i lang="ro">bar</i>, Romanian for pub.</p>
+
+      <figure class="hero-shot">
+        <img src="/media/hero.png" width="1280" height="800"
+             alt="SSHbar with a terminal running htop on a server named app-1, and live CPU, memory, network and disk stats along the bottom">
+      </figure>
+    </section>
+
+    <section class="board" id="menu" aria-labelledby="menu-title">
+      <div class="board-inner">
+        <h2 id="menu-title">The menu</h2>
+        <p class="board-intro">Everything is free. Items marked <span class="tag">desktop</span> aren't in the Android app yet.</p>
+
+        <ul class="menu">
+          <li>
+            <h3 class="item"><span class="item-name">Terminal</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Tabs, full colour, clickable links, scrollback search and one-click reconnect.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Live server stats</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>CPU, memory, network, disk, load and uptime under the terminal, read over the same connection. Nothing to install on the server.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Sync without an account</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Hosts and snippets travel between your devices in one encrypted file, kept in a folder you already sync.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Proton Pass</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Passwords and SSH keys come straight from your vault when you connect, and stay in memory only.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Jump hosts</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Reach private servers through a bastion, even a chain of them, with every server's host key checked on the way.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Snippets</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Saved commands in a palette, and suggested by the cursor as you type. They're filled in, and you press Enter to run them.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">File manager <span class="tag">desktop</span></span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Two panes, this computer and the server. Drag files or whole folders across and follow them in the transfer queue.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Port forwarding <span class="tag">desktop</span></span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Local, remote and SOCKS5 forwards, saved per host and started when you connect.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Imports <span class="tag">desktop</span></span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Bring your hosts from <code>~/.ssh/config</code>, a JSON file or a Termix export.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="showcase wrap" aria-labelledby="showcase-title">
+      <h2 id="showcase-title">See it work</h2>
+
+      <div class="demo">
+        <div class="demo-text">
+          <h3>Suggestions while you type</h3>
+          <p>After three letters, matching snippets appear by the cursor. Pick one with the arrow keys and it's filled in for you.</p>
+        </div>
+        <img class="shot" src="/media/snippet-suggestions.gif" width="760" height="260" loading="lazy"
+             alt="Typing sudo apt up shows sudo apt update and sudo apt upgrade; the first is picked and filled in">
+      </div>
+
+      <div class="demo">
+        <div class="demo-text">
+          <h3>A private server, through a bastion</h3>
+          <p><code>app-1</code> is only reachable from inside the network. SSHbar goes through <code>bastion</code> first and checks both host keys.</p>
+        </div>
+        <img class="shot" src="/media/jump-host.gif" width="960" height="600" loading="lazy"
+             alt="Connecting to app-1 through a jump host, trusting its host key, and getting a shell">
+      </div>
+
+      <div class="demo">
+        <div class="demo-text">
+          <h3>Upload a whole folder</h3>
+          <p>Drag it from this computer to the server and watch its progress, speed and time left in the queue.</p>
+        </div>
+        <img class="shot" src="/media/file-transfer.gif" width="960" height="600" loading="lazy"
+             alt="Uploading a folder named shop-release to the server, with a progress bar">
+      </div>
+
+      <div class="demo demo-phone">
+        <div class="demo-text">
+          <h3>On your phone too</h3>
+          <p>The Android app has the same hosts, terminal, snippets and live stats, with a row of Ctrl, Alt, Esc, Tab and arrow keys above the keyboard.</p>
+        </div>
+        <img class="shot" src="/media/android.png" width="1104" height="1200" loading="lazy"
+             alt="The Android app: a host list grouped into Home lab, Production and Staging, and a terminal with snippet suggestions">
+      </div>
+    </section>
+
+    <section class="sync wrap" aria-labelledby="sync-title">
+      <h2 id="sync-title">Your hosts on every device, with no account</h2>
+      <p class="section-lede">
+        There's no SSHbar server to sign up for. Your hosts live in one encrypted file, in any folder
+        you already sync: Dropbox, OneDrive, Google Drive, Syncthing, Proton Drive, a NAS share, or a USB stick.
+      </p>
+      <ol class="steps">
+        <li>
+          <h3>Create the sync file</h3>
+          <p>In Settings, save a sync file into your synced folder and choose a master password.</p>
+        </li>
+        <li>
+          <h3>Open it on your other devices</h3>
+          <p>Pick the same file and enter the same password. The password can be remembered in the system keychain.</p>
+        </li>
+        <li>
+          <h3>Edit anywhere</h3>
+          <p>Each device keeps its own copy and works offline. Changes merge host by host, and the newest edit wins.</p>
+        </li>
+      </ol>
+      <p class="fine">
+        The file is encrypted with AES-256-GCM, using a key derived from your password with scrypt.
+        Without the password it shows nothing, not even host names. If you use Proton Pass, you can
+        sync through a note in your vault instead.
+      </p>
+    </section>
+
+    <section class="download wrap" id="download" aria-labelledby="download-title">
+      <h2 id="download-title">Download</h2>
+      <p class="section-lede" id="release-line">Get the latest version from GitHub.</p>
+
+      <div class="platforms">
+        <div class="platform" data-os="windows">
+          <h3>Windows</h3>
+          <ul class="files">
+            <li><a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="^SSHbar-Setup-.*\.exe$">Installer</a> <span class="size"></span></li>
+            <li><a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="^SSHbar-.*-portable-.*\.exe$">Portable, no install</a> <span class="size"></span></li>
+          </ul>
+          <p class="note">The app isn't code-signed yet, so Windows may warn you on first run. Choose <i>More info</i>, then <i>Run anyway</i>.</p>
+        </div>
+        <div class="platform" data-os="linux">
+          <h3>Linux</h3>
+          <ul class="files">
+            <li><a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="\.AppImage$">AppImage</a> <span class="size"></span></li>
+            <li><a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="_amd64\.deb$">Debian and Ubuntu (.deb)</a> <span class="size"></span></li>
+          </ul>
+          <p class="note">Make the AppImage executable, then run it. Both are for 64-bit x86.</p>
+        </div>
+        <div class="platform" data-os="android">
+          <h3>Android 8 or newer</h3>
+          <ul class="files">
+            <li><a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="-android\.apk$">APK</a> <span class="size"></span></li>
+          </ul>
+          <p class="note">Open the file on your phone and allow your browser or files app to install it.</p>
+        </div>
+        <div class="platform" data-os="mac">
+          <h3>macOS</h3>
+          <p class="note">There's no macOS download yet. You can <a href="https://github.com/sshbar/SSHBar#building-from-source">build it from source</a>.</p>
+        </div>
+      </div>
+
+      <p class="fine">
+        SSHbar checks GitHub for a newer version at startup and tells you about it. It never downloads
+        or installs anything by itself. Checksums for every file are in
+        <a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="^SHA256SUMS\.txt$">SHA256SUMS.txt</a>.
+        How releases are built and signed is in the <a href="/code-signing-policy">code signing policy</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>SSHbar is open source under the MIT license, made by <a href="https://nicuorlov.com">Nicolae Orlov</a>.</p>
+    <ul>
+      <li><a href="https://github.com/sshbar/SSHBar">Source code</a></li>
+      <li><a href="https://github.com/sshbar/SSHBar/issues">Report a problem</a></li>
+      <li><a href="/code-signing-policy">Code signing policy</a></li>
+      <li><a href="/code-signing-policy#privacy">Privacy</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

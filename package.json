@@ -1,0 +1,26 @@
+{
+  "name": "sshbar-dev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The sshbar.dev landing page",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/sshbar/sshbar.dev.git" },
+  "scripts": {
+    "media": "node scripts/fetch-media.mjs",
+    "predev": "npm run media",
+    "dev": "vite",
+    "prebuild": "npm run media",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1",
+    "wrangler": "^4.171.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource-variable/martian-mono": "^5.3.1"
+  }
+}

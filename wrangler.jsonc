@@ -1,0 +1,11 @@
+// Cloudflare Worker that serves the built site (dist/) as static assets on sshbar.dev.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sshbar-dev",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "sshbar.dev", "custom_domain": true }]
+}
