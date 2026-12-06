@@ -382,6 +382,18 @@ p { margin: 0; }
 }
 
 .platform h3 { font-family: var(--mono); font-stretch: 87.5%; }
+.platform h3 .beta {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0.05em 0.5em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.7em;
+  font-weight: 500;
+  vertical-align: 0.15em;
+}
 
 .files {
   list-style: none;
@@ -430,6 +442,32 @@ p { margin: 0; }
   color: var(--muted);
   font-size: 0.95rem;
 }
+
+.support {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.support p { max-width: var(--measure); margin: 0; color: var(--ink); }
+.coffee {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+  text-decoration: none;
+}
+.coffee:hover { background: #18303c; }
+.coffee svg { color: var(--mint); }
 
 .site-footer ul {
   list-style: none;

@@ -7,6 +7,21 @@ const PRIMARY = {
   windows: { pattern: /^SSHbar-Setup-.*\.exe$/, label: 'Download for Windows', kind: 'installer' },
   linux: { pattern: /\.AppImage$/, label: 'Download for Linux', kind: 'AppImage' },
   android: { pattern: /-android\.apk$/, label: 'Download for Android', kind: 'APK' },
+  'mac-arm64': { pattern: /-mac-arm64\.dmg$/, label: 'Download for Mac', kind: 'Apple Silicon' },
+  'mac-x64': { pattern: /-mac-x64\.dmg$/, label: 'Download for Mac', kind: 'Intel' },
+}
+
+// Browsers say "Intel" in every Mac's user agent. Chromium-based ones can tell the real processor;
+// elsewhere (Safari, Firefox) the button points at the two Mac downloads instead of guessing.
+async function macKind() {
+  try {
+    const { architecture } = await navigator.userAgentData.getHighEntropyValues(['architecture'])
+    if (architecture === 'arm') return 'mac-arm64'
+    if (architecture === 'x86') return 'mac-x64'
+  } catch {
+    // not available in this browser
+  }
+  return null
 }
 
 function detectOs() {
@@ -55,7 +70,13 @@ async function fillRelease(os) {
     if (size) size.textContent = megabytes(asset.size)
   }
 
-  const primary = PRIMARY[os]
+  const primary = PRIMARY[os === 'mac' ? await macKind() : os]
+  if (os === 'mac' && !primary) {
+    const button = document.getElementById('hero-download')
+    button.textContent = 'Download for Mac'
+    document.getElementById('hero-meta').innerHTML = `Version ${version}, for Apple Silicon and Intel. <a href="#download">Choose yours</a>`
+    return
+  }
   const asset = primary && release.assets.find((a) => primary.pattern.test(a.name))
   if (asset) {
     const button = document.getElementById('hero-download')
