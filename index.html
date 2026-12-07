@@ -65,7 +65,7 @@
         <ul class="menu">
           <li>
             <h3 class="item"><span class="item-name">Terminal</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
-            <p>Tabs, full colour, clickable links and scrollback search. When the connection drops, it reconnects by itself in the same tab.</p>
+            <p>Tabs, full colour, clickable links, scrollback search and a right-click menu. When the connection drops, it reconnects by itself in the same tab.</p>
           </li>
           <li>
             <h3 class="item"><span class="item-name">Live server stats</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
@@ -86,6 +86,10 @@
           <li>
             <h3 class="item"><span class="item-name">Snippets</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
             <p>Saved commands in a palette, and suggested by the cursor as you type. They're filled in, and you press Enter to run them.</p>
+          </li>
+          <li>
+            <h3 class="item"><span class="item-name">Favourites</span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
+            <p>Star the servers you use most and they stay at the top of the list, on every device you sync.</p>
           </li>
           <li>
             <h3 class="item"><span class="item-name">File manager <span class="tag">desktop</span></span><span class="leader" aria-hidden="true"></span><span class="price">free</span></h3>
@@ -209,9 +213,12 @@
       </div>
 
       <p class="fine">
-        SSHbar checks GitHub for a newer version at startup and tells you about it. It never downloads
-        or installs anything by itself. Checksums for every file are in
-        <a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="^SHA256SUMS\.txt$">SHA256SUMS.txt</a>.
+        SSHbar checks GitHub for a newer version at startup and tells you about it. The Linux AppImage can
+        then update itself when you click <i>Update now</i>; nothing is downloaded or installed until you do.
+        Checksums for every file are in
+        <a href="https://github.com/sshbar/SSHBar/releases/latest" data-asset="^SHA256SUMS\.txt$">SHA256SUMS.txt</a>,
+        and each file has a build attestation: <code>gh attestation verify &lt;file&gt; -R sshbar/SSHBar</code>
+        confirms GitHub Actions built it from this source.
         How releases are built and signed is in the <a href="/code-signing-policy">code signing policy</a>.
       </p>
     </section>
